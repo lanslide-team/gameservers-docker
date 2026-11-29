@@ -22,6 +22,10 @@ reflex-arena/data
 retrocycles/data
 rust/data
 stardew/data
+stardew/farmageddon/bin/
+stardew/farmageddon/build/
+stardew/farmageddon/lib/
+stardew/farmageddon/obj/
 tf2/data
 steamcmd
 trackmania-forever/*.zip
